@@ -24,7 +24,7 @@ input, button, textarea, select {
             border: 1px solid #e4b53ea7;
         }
 
-image {
+.image {
             float: right;
             margin: 5px 0 15px 25px;
             shape-outside: circle();
@@ -41,7 +41,7 @@ image {
             margin-right: auto;
         }
 
-image:hover {
+.image:hover {
             transform: scale(1.05);
             filter: sepia(0%) contrast(80%) brightness(103%);
             box-shadow: 0 8px 20px rgba(223, 193, 58, 0.5);
